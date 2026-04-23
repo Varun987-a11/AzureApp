@@ -1,0 +1,24 @@
+trigger:
+- main
+
+stages:
+- stage: Build
+  jobs:
+  - job: BuildJob
+    steps:
+    - script: echo "Building..."
+      displayName: Build Step
+
+- stage: Test
+  jobs:
+  - job: TestJob
+    steps:
+    - script: echo "Testing..."
+      displayName: Test Step
+
+- stage: Deploy
+  jobs:
+  - job: DeployJob
+    steps:
+    - script: echo "Deploying..."
+      displayName: Deploy Step
