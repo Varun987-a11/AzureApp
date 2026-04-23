@@ -1,6 +1,9 @@
 trigger:
 - main
 
+pool:
+  vmImage: 'ubuntu-latest'
+
 stages:
 - stage: Build
   jobs:
@@ -22,3 +25,4 @@ stages:
     steps:
     - script: echo "Deploying..."
       displayName: Deploy Step
+
